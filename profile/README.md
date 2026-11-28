@@ -17,7 +17,8 @@ Browse the project areas on [Committed Sins](https://committedsins.dev/organizat
 
 | Topic | Title | Slug |
 | --- | --- | --- |
-| aureka-photos | Aureka Photos | aureka-photos |
+| photon | Aureka Photos | aureka-photos |
+| graviton | Aureka Space | aureka-space |
 | website | Sites | sites |
 
 ## aureka.photos
